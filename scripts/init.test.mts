@@ -50,7 +50,7 @@ describe.skipIf(!isTemplate)('fillPlaceholders on the template files', () => {
         const result = fillPlaceholders(templateFiles(), values);
         expect(result['CLAUDE.md']).not.toContain('Template repo');
         expect(result['CLAUDE.md']).toContain('my-app — describe what this project does');
-        expect(result['CLAUDE.md']).toMatch(/^This file provides guidance[^\n]*\n\n## Project Overview\n/m);
+        expect(result['CLAUDE.md']).toMatch(/^# CLAUDE\.md\n\n## Project Overview\n/);
     });
 
     test('rewrites only the copyright line of LICENSE', () => {

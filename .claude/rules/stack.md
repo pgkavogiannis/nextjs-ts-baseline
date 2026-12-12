@@ -1,7 +1,8 @@
 # Project Stack Rules
 
-> Project-specific. Builds on the ECC `common/` rules at user level (`~/.claude/rules/ecc/common/`) and the
-> vendored ECC `react/`, `typescript/` and `web/` packs in this directory. Where they disagree, this file wins.
+> Project-specific. Builds on the ECC `common/` rules at user level (`~/.claude/rules/ecc/common/`, copied from the
+> ECC checkout — repeat on each machine) and the vendored ECC `react/`, `typescript/` and `web/` packs in this
+> directory. Where they disagree, this file wins.
 
 The vendored packs are kept identical to ECC upstream except for their `common/` links, which point at the
 user-level copy. Put project overrides here, not in them, so a pack can be re-copied from ECC without losing them.
