@@ -1,7 +1,5 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code when working with code in this repository.
-
 > **Template repo.** This is a configs-only Next.js/TypeScript starter — no `pages/`, `app/`,
 > or `components/` exist yet (see [README.md](README.md)). This same CLAUDE.md is also the
 > starter file copied into bootstrapped projects, so `{{PROJECT_NAME}}` below is an
@@ -36,15 +34,8 @@ make ci           # Full CI check: lint + typecheck + test:coverage + build
 
 ## Architecture
 
-No source tree exists in this template. After scaffolding `pages/` or `app/` (see
-README.md → Bootstrap), a typical layout looks like:
-
-```
-/pages         # Next.js pages (or /app for App Router)
-/components    # Shared UI components
-/styles        # Global styles and Tailwind config
-/public        # Static assets
-```
+No source tree yet. Scaffold `pages/` or `app/` (see README.md → Bootstrap), then describe the real
+layout here.
 
 ## Key Patterns
 
@@ -53,10 +44,3 @@ See [USAGE.md](USAGE.md) for the rationale behind non-obvious config choices (Ya
 
 <!-- Document project-specific patterns here as the project evolves -->
 <!-- Examples: per-page layouts, auth flow, data fetching strategy -->
-
-## Project Claude tooling
-
-- Rule packs: ECC `common/` is installed at user level (`~/.claude/rules/ecc/common/`, copied from the ECC
-  checkout — repeat on each machine). Only the stack packs this repo uses, `react/`, `typescript/` and `web/`,
-  are vendored in `.claude/rules/`, identical to ECC except that their `common/` links point at the user-level
-  path. Project overrides go in `.claude/rules/stack.md`, not in the packs.
